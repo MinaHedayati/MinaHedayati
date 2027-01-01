@@ -1,16 +1,16 @@
 <!-- ================= HERO ================= -->
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Mina Hedayati — Frontend Developer"/>
+  <img src="assets/hero.png" width="100%" alt="Mina Hedayati — Frontend Developer"/>
 </p>
 
 <!-- ================= ABOUT ME & SKILLS ================= -->
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img src="assets/about.svg" width="100%" alt="About Mina Hedayati"/>
+      <img src="assets/about.png" width="100%" alt="About Mina Hedayati"/>
     </td>
     <td width="50%" align="center" valign="middle">
-      <img src="assets/skills.svg" width="100%" alt="Frontend development skills"/>
+      <img src="assets/skills.png" width="100%" alt="Frontend development skills"/>
     </td>
   </tr>
 </table>
